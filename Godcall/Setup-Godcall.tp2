@@ -507,7 +507,7 @@ LANGUAGE ~French by Deratiseur~
          ~godcall/language/french/Verin.tra~
 
 
-LANGUAGE ~Korean (Claude translation)~
+LANGUAGE ~Korean (Claude translation, reviewed by WRT9214)~
          ~korean~
          ~godcall/language/korean/setup-godcall.tra~
          ~godcall/language/korean/godcall-journal.tra~
