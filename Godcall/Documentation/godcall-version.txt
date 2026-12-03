@@ -1,3 +1,6 @@
+Version 3.4
+- added Korean Claude translation, reviewed by WRT9214, thank you very much!
+
 Version 3.3
 - added French translation by Deratiseur, thank you very much!
 

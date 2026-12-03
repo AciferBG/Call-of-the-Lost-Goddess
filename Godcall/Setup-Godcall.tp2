@@ -7,7 +7,7 @@
  *************************************************************************/
 BACKUP ~godcall/backup~
 AUTHOR "Acifer"
-VERSION ~v3.3~
+VERSION ~v3.4~
 
 AUTO_EVAL_STRINGS
 AUTO_TRA ~godcall\language\%s~
