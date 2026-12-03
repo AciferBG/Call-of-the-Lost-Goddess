@@ -62,6 +62,8 @@ The mod is available in:
 - Spanish
 - Brazilian Portuguese
 - Polish
+- French
+- Korean
 
 ---
 
