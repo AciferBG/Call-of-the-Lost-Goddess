@@ -506,6 +506,58 @@ LANGUAGE ~French by Deratiseur~
          ~godcall/language/french/Spellkey_merchant.tra~
          ~godcall/language/french/Verin.tra~
 
+
+LANGUAGE ~Korean (Claude translation, reviewed by WRT9214)~
+         ~korean~
+         ~godcall/language/korean/setup-godcall.tra~
+         ~godcall/language/korean/godcall-journal.tra~
+         ~godcall/language/korean/godcall-items.tra~
+         ~godcall/language/korean/01_Quest_start_in_Athkatla.tra~
+         ~godcall/language/korean/AC#001_WAUKEEN.tra~
+         ~godcall/language/korean/AC#W44_Counting_House_Maretta.tra~
+         ~godcall/language/korean/AC#W01_Dialogues_Goldspires_outside.tra~
+         ~godcall/language/korean/AC#W03_Goldspire_temple_interior.tra~
+         ~godcall/language/korean/AC#W4A_Succubus_lair.tra~
+         ~godcall/language/korean/AC#W4C_Gladiator_area.tra~
+         ~godcall/language/korean/AC#W4D_Dretch_area.tra~
+         ~godcall/language/korean/AC#W4G_Glabrezu_lair.tra~
+         ~godcall/language/korean/AC#W4S_Succubus_child_area.tra~
+         ~godcall/language/korean/AC#W4W_Azzelbath_weeping_goddess.tra~
+         ~godcall/language/korean/AC#W4W_weeping_goddess_sidechars.tra~
+         ~godcall/language/korean/AC#W06_8_Goldspire_tents.tra~
+         ~godcall/language/korean/AC#W12_Sojourner_Portal.tra~
+         ~godcall/language/korean/AC#W19_Infinite_Staircase_first_level.tra~
+         ~godcall/language/korean/AC#W30_Infinite_Staircase.tra~
+         ~godcall/language/korean/AC#W30_Modron_machine.tra~
+         ~godcall/language/korean/AC#W40_Mefisto.tra~
+         ~godcall/language/korean/AC#W40_Samora.tra~
+         ~godcall/language/korean/AC#W41_Sodden_solar.tra~
+         ~godcall/language/korean/AC#W42_Marettas_Beds.tra~
+         ~godcall/language/korean/AC#W44_Counting_House_Maretta.tra~
+         ~godcall/language/korean/AC#W45_Nighthag_house.tra~
+         ~godcall/language/korean/AC#W47_Nalfeshnee.tra~
+         ~godcall/language/korean/AC#W50_abyssal_plains.tra~
+         ~godcall/language/korean/AC#W51_Bebilith_Lair.tra~
+         ~godcall/language/korean/AC#W52_traitor_prison.tra~
+         ~godcall/language/korean/AC#W54_56_57.tra~
+         ~godcall/language/korean/AC#W60_61_blood_war.tra~
+         ~godcall/language/korean/AC#W70_chamber_of_temptation.tra~
+         ~godcall/language/korean/AC#W71_test_of_lust.tra~
+         ~godcall/language/korean/AC#W72_gluttony.tra~
+         ~godcall/language/korean/AC#W73_envy.tra~
+         ~godcall/language/korean/AC#W74_wrath.tra~
+         ~godcall/language/korean/AC#W75_pride.tra~
+         ~godcall/language/korean/AC#W76_greed.tra~
+         ~godcall/language/korean/AC#W77_test of sloth.tra~
+         ~godcall/language/korean/AC#W80.tra~
+         ~godcall/language/korean/Belthazaar_drums.tra~
+         ~godcall/language/korean/Book_of_fiends.tra~
+         ~godcall/language/korean/CROMWELL.tra~
+         ~godcall/language/korean/Goldspire_Main_Dialogues.tra~
+         ~godcall/language/korean/planar_guild.tra~
+         ~godcall/language/korean/Spellkey_merchant.tra~
+         ~godcall/language/korean/Verin.tra~
+
 ///////////////////////////////////////////////////////////////////////
 ///////////////////////////////////////////////////////////////////////
 // Godcall (main component)
