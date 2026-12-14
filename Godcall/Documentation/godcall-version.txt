@@ -1,3 +1,37 @@
+Version 3.4
+- added Korean Claude translation, reviewed by WRT9214, thank you very much!
+
+Version 3.3
+- added French translation by Deratiseur, thank you very much!
+
+Version 3.2
+- added Italian translation by Sauler, thank you very much!
+
+Version 3.1
+- fixed bug in the dialogue of the orphan in area AC#W76
+- updated German Translation
+
+Version 3.0
+- Fix position of Goldspire worldmap's icon to prevent overlapping with Gnoll Stronghold or Ormyrrs' Peak (SotSC), by Roberciiik
+- Fix worldmap location names for names with spaces, by Roberciiik
+- Maggot Hide now inflicts 1-5 points of damage per hit and only grants 5% resistance vs. crushing, piercing, slashing and missile attacks 
+- Maggot Hide is not stackable with other items of protection anymore
+- Sore Defeat now casts only 3 rounds improved haste and only once per day
+- assigned unique scripts to the succubus and incubus in area AC#W71 to prevent other mods altering their scripts (both used the original DEMSUC.BCS before)
+
+Version 2.9
+- added Polish translation by my_summertime, thank you very much!
+- Add installation instructions for Call Of The Lost Goddess
+- Added new entries for mod installation instructions and requirements.
+- Add Russian translations for mod components
+- Update setup-godcall.tra with mod Details
+- Add new translations for mod components in Spanish
+- Add Polish language support to Setup-Godcall.tp2
+- Fix Polish translations in Book_of_fiends.tra
+
+Version 2.8
+- updated chinese Version
+
 Version 2.7
 - updated chinese Version
 
